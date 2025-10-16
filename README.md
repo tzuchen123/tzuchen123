@@ -33,21 +33,6 @@ I focus on **API design**, **system performance**, and **deployment automation**
 
 ---
 
-### [smell-Fishy](https://github.com/tzuchen123/smell-Fishy)
-
-> 基於 Socket.IO 的即時對戰平台
-
-**技術棧：**  
-- 前端：Vue 3、Vite、Vue Router  
-- 後端：Node.js、Express.js、Socket.IO
-
-**功能設計：**  
-- 房間管理系統（可自動或手動建立房間）  
-- 玩家即時配對與斷線重連處理  
-- 遊戲狀態透過 Socket.IO 同步雙方畫面
-
----
-
 ### [PriceDropAlert](https://github.com/tzuchen123/PriceDropAlert)
 
 > 使用者可透過 LINE Bot 發送指令來追蹤商品價格
