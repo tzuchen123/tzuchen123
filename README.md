@@ -13,6 +13,9 @@ Backend & SRE engineer. I run the backend and production operations of an IoT pl
 rewritten from real production work (canary monitor, event-loop stall sampler, serverless fleet telemetry,
 safe runtime upgrades).
 
+**How I work with AI → [claude-code-ops-playbook](https://github.com/tzuchen123/claude-code-ops-playbook)**: guardrails,
+runbook skills and memory for running ops with Claude Code.
+
 `Python` · `TypeScript / Bun` · `Node.js` · `PHP / Laravel` · `Django` · `AWS` · `Docker Swarm` · `nginx` · `Traefik` · `MySQL` · `DynamoDB` · `Redis`
 
 ---
